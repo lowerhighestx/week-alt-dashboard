@@ -1,7 +1,7 @@
 {
   "provider": "cmc_pro_api",
   "sourceUrl": "https://pro-api.coinmarketcap.com/v1/altcoin-season-index/historical?timeframe=90d",
-  "fetchedAt": "2026-12-22T15:09:43.912Z",
+  "fetchedAt": "2026-12-22T20:55:13.599Z",
   "series": {
     "90d": [
       52,
@@ -93,7 +93,7 @@
       59,
       57,
       53,
-      57
+      60
     ],
     "30d": [
       57,
@@ -125,7 +125,7 @@
       59,
       57,
       53,
-      57
+      60
     ],
     "7d": [
       67,
@@ -134,11 +134,11 @@
       59,
       57,
       53,
-      57
+      60
     ]
   },
   "points": 90,
-  "latestValue": 57,
+  "latestValue": 60,
   "providersTried": [
     "cmc_pro_api"
   ],

@@ -1,207 +1,207 @@
 {
   "provider": "cmc_pro_api",
   "sourceUrl": "https://pro-api.coinmarketcap.com/v2/cryptocurrency/quotes/latest",
-  "fetchedAt": "2026-12-24T00:34:06.255Z",
+  "fetchedAt": "2026-12-24T06:54:51.245Z",
   "quotes": {
     "GRASS": {
       "symbol": "GRASS",
       "slug": "grass",
       "id": 32956,
-      "price": 0.30561716412607004,
-      "marketCap": 74541582.22733104,
-      "capLabel": "$75M",
-      "percentChange24h": -1.977386619691,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 0.30331703540459853,
+      "marketCap": 73980569.12220883,
+      "capLabel": "$74M",
+      "percentChange24h": 0.24904350395,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "BERA": {
       "symbol": "BERA",
       "slug": "berachain",
       "id": 24647,
-      "price": 0.06435178600138135,
-      "marketCap": 24584543.864664085,
+      "price": 0.06570406151036991,
+      "marketCap": 25102417.16680764,
       "capLabel": "$25M",
-      "percentChange24h": -0.760911402068,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "percentChange24h": 2.917472982506,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "ASTER": {
       "symbol": "ASTER",
       "slug": "aster",
       "id": 36341,
-      "price": 0.4024623511240739,
-      "marketCap": 1098109617.2607615,
+      "price": 0.4013331110668652,
+      "marketCap": 1095028510.758368,
       "capLabel": "$1.10B",
-      "percentChange24h": 0.720582130231,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "percentChange24h": 1.134335192249,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "HYPE": {
       "symbol": "HYPE",
       "slug": "hyperliquid",
       "id": 32196,
-      "price": 68.22080518912166,
-      "marketCap": 17048460997.332268,
-      "capLabel": "$17.05B",
-      "percentChange24h": 1.156214568205,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 68.96255951024429,
+      "marketCap": 17233792979.339806,
+      "capLabel": "$17.23B",
+      "percentChange24h": 4.002188671939,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "AAVE": {
       "symbol": "AAVE",
       "slug": "aave",
       "id": 7278,
-      "price": 92.51103806091382,
-      "marketCap": 1429013106.283775,
-      "capLabel": "$1.43B",
-      "percentChange24h": 0.369964609728,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 92.07652661673366,
+      "marketCap": 1422301233.5996284,
+      "capLabel": "$1.42B",
+      "percentChange24h": 1.470589398021,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "PENGU": {
       "symbol": "PENGU",
       "slug": "pudgy-penguins",
       "id": 34466,
-      "price": 0.003247307841164309,
-      "marketCap": 204127057.12188116,
-      "capLabel": "$204M",
-      "percentChange24h": 1.659443137034,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 0.003269558817811339,
+      "marketCap": 205525762.32730368,
+      "capLabel": "$206M",
+      "percentChange24h": 4.896999076795,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "ENA": {
       "symbol": "ENA",
       "slug": "ethena",
       "id": 30171,
-      "price": 0.1271085213239132,
-      "marketCap": 1727881461.7469451,
-      "capLabel": "$1.73B",
-      "percentChange24h": 5.637182331583,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 0.12549079158021895,
+      "marketCap": 1705890448.0436013,
+      "capLabel": "$1.71B",
+      "percentChange24h": 4.846928442018,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "PENDLE": {
       "symbol": "PENDLE",
       "slug": "pendle",
       "id": 9481,
-      "price": 0.9262003560820582,
-      "marketCap": 161317942.42572284,
-      "capLabel": "$161M",
-      "percentChange24h": -1.422636114435,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 0.9294009329305255,
+      "marketCap": 161876488.50866625,
+      "capLabel": "$162M",
+      "percentChange24h": 0.805908784207,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "VIRTUAL": {
       "symbol": "VIRTUAL",
       "slug": "virtual-protocol",
       "id": 29420,
-      "price": 0.30753162438164233,
-      "marketCap": 202691489.60415816,
-      "capLabel": "$203M",
-      "percentChange24h": 4.229178263567,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 0.3127909518954165,
+      "marketCap": 206157867.835101,
+      "capLabel": "$206M",
+      "percentChange24h": 7.927887267052,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "ZRO": {
       "symbol": "ZRO",
       "slug": "layerzero",
       "id": 26997,
-      "price": 0.6117903440370708,
-      "marketCap": 497079654.53012,
-      "capLabel": "$497M",
-      "percentChange24h": -6.009635569486,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 0.6137493736001491,
+      "marketCap": 498671366.0501211,
+      "capLabel": "$499M",
+      "percentChange24h": -1.113205344475,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "MNT": {
       "symbol": "MNT",
       "slug": "mantle",
       "id": 27075,
-      "price": 0.19233250416162778,
-      "marketCap": 637005904.355092,
-      "capLabel": "$637M",
-      "percentChange24h": -1.203041558535,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 0.19358640088975082,
+      "marketCap": 641158814.5599874,
+      "capLabel": "$641M",
+      "percentChange24h": 0.20185769438,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "AERO": {
       "symbol": "AERO",
       "slug": "aerodrome-finance",
       "id": 29270,
-      "price": 0.37954073626331786,
-      "marketCap": 322241714.90852946,
+      "price": 0.37899822875792827,
+      "marketCap": 321872527.7362711,
       "capLabel": "$322M",
-      "percentChange24h": -1.960282156108,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "percentChange24h": 0.953955283938,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "MET": {
       "symbol": "MET",
       "slug": "meteora",
       "id": 38353,
-      "price": 0.15364522541680634,
-      "marketCap": 87923483.05137034,
-      "capLabel": "$88M",
-      "percentChange24h": -2.79282360575,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 0.15714881515291348,
+      "marketCap": 89936485.05494562,
+      "capLabel": "$90M",
+      "percentChange24h": 2.358019082969,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "PUMP": {
       "symbol": "PUMP",
       "slug": "pump-fun",
       "id": 36507,
-      "price": 0.002775793353173154,
-      "marketCap": 1252388670.5238426,
-      "capLabel": "$1.25B",
-      "percentChange24h": 7.266678213992,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 0.002813306958522392,
+      "marketCap": 1269211584.307033,
+      "capLabel": "$1.27B",
+      "percentChange24h": 12.015649555675,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "ARB": {
       "symbol": "ARB",
       "slug": "arbitrum",
       "id": 11841,
-      "price": 0.10709860381101748,
-      "marketCap": 771663546.7625384,
-      "capLabel": "$772M",
-      "percentChange24h": -0.187462891682,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 0.1069770068107501,
+      "marketCap": 770787419.81818,
+      "capLabel": "$771M",
+      "percentChange24h": 2.784899670138,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "INJ": {
       "symbol": "INJ",
       "slug": "injective",
       "id": 7226,
-      "price": 4.984328825666848,
-      "marketCap": 498288153.70712626,
-      "capLabel": "$498M",
-      "percentChange24h": -0.486997413355,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 5.0501375880365265,
+      "marketCap": 504867119.0695391,
+      "capLabel": "$505M",
+      "percentChange24h": 1.862750999073,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "SOL": {
       "symbol": "SOL",
       "slug": "solana",
       "id": 5426,
-      "price": 59.14783724436544,
-      "marketCap": 35283324782.722,
-      "capLabel": "$35.28B",
-      "percentChange24h": -0.940255605662,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 59.381039451395374,
+      "marketCap": 35422430452.76432,
+      "capLabel": "$35.42B",
+      "percentChange24h": 1.51396207923,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "BTC": {
       "symbol": "BTC",
       "slug": "bitcoin",
       "id": 1,
-      "price": 47057.81533707627,
-      "marketCap": 947237754875.1869,
-      "capLabel": "$947.24B",
-      "percentChange24h": -0.949987050084,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 47513.24554984458,
+      "marketCap": 956411155145.5721,
+      "capLabel": "$956.41B",
+      "percentChange24h": 0.760387410766,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "ETH": {
       "symbol": "ETH",
       "slug": "ethereum",
       "id": 1027,
-      "price": 1530.0144611803994,
-      "marketCap": 187165490285.11356,
-      "capLabel": "$187.17B",
-      "percentChange24h": 0.050484885105,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 1537.6046795122593,
+      "marketCap": 188098490028.5498,
+      "capLabel": "$188.10B",
+      "percentChange24h": 1.072618336995,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     },
     "BNB": {
       "symbol": "BNB",
       "slug": "bnb",
       "id": 1839,
-      "price": 453.8423747106469,
-      "marketCap": 59683897912.25946,
-      "capLabel": "$59.68B",
-      "percentChange24h": -0.61286691805,
-      "lastUpdated": "2026-12-24T00:33:05.000Z"
+      "price": 456.3238283556726,
+      "marketCap": 60010223021.99353,
+      "capLabel": "$60.01B",
+      "percentChange24h": 1.502071639616,
+      "lastUpdated": "2026-12-24T06:54:05.000Z"
     }
   },
   "missingSymbols": [
